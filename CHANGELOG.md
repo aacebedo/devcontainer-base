@@ -2,6 +2,14 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v1.26.6](https://github.com/aacebedo/devcontainer-base/compare/862be80fbca3777b4bb0057aadd185e29c212ef1..v1.26.6) - 2026-11-30
+#### Miscellaneous Chores
+- (**deps**) Update BAT_VERSION in src/Dockerfile - ([0b5d25e](https://github.com/aacebedo/devcontainer-base/commit/0b5d25e01b0b99ed7f66f4ca267ba249c18ee624)) - ci-actions-dep-updater[bot]
+- (**deps**) Update MISE_VERSION in src/Dockerfile - ([b7817cc](https://github.com/aacebedo/devcontainer-base/commit/b7817ccf52966887ef785bb5b968c4cb9cd2e305)) - ci-actions-dep-updater[bot]
+- (**deps**) Update JJUI_VERSION in src/Dockerfile - ([862be80](https://github.com/aacebedo/devcontainer-base/commit/862be80fbca3777b4bb0057aadd185e29c212ef1)) - ci-actions-dep-updater[bot]
+
+- - -
+
 ## [v1.26.5](https://github.com/aacebedo/devcontainer-base/compare/c1df3100910d37c6e47eb2b6eda5154cbeaeece1..v1.26.5) - 2026-11-23
 #### Miscellaneous Chores
 - (**deps**) Update ATUIN_VERSION in src/Dockerfile - ([d5f6bea](https://github.com/aacebedo/devcontainer-base/commit/d5f6bea54cd853d978433a9988fa739a0b51f3f5)) - ci-actions-dep-updater[bot]
