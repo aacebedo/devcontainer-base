@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v1.28.0](https://github.com/aacebedo/devcontainer-base/compare/f22b96c68950078aa32272130c1cde30d1818cd1..v1.28.0) - 2026-12-05
+#### Features
+- add gh and pi - ([f22b96c](https://github.com/aacebedo/devcontainer-base/commit/f22b96c68950078aa32272130c1cde30d1818cd1)) - Alexandre ACEBEDO
+
+- - -
+
 ## [v1.27.0](https://github.com/aacebedo/devcontainer-base/compare/a95302f836cb3e81b10aaffa14a2991432d6e5ec..v1.27.0) - 2026-12-05
 #### Features
 - install global tools and shell config with mise - ([a95302f](https://github.com/aacebedo/devcontainer-base/commit/a95302f836cb3e81b10aaffa14a2991432d6e5ec)) - Alexandre ACEBEDO
