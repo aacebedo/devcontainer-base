@@ -1,6 +1,6 @@
 FROM ubuntu:26.10
 
-ARG MISE_VERSION=2026.11.16
+ARG MISE_VERSION=2026.12.3
 
 COPY --chmod=0644 99_apt_no_recommends /etc/apt/apt.conf.d/99_apt_no_recommends
 COPY --chmod=644 001_common_config.toml 005_packages.toml 006_zshrc.toml 007_starship.toml /etc/mise/conf.d/
