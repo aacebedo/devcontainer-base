@@ -2,6 +2,19 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v1.27.0](https://github.com/aacebedo/devcontainer-base/compare/a95302f836cb3e81b10aaffa14a2991432d6e5ec..v1.27.0) - 2026-12-05
+#### Features
+- install global tools and shell config with mise - ([a95302f](https://github.com/aacebedo/devcontainer-base/commit/a95302f836cb3e81b10aaffa14a2991432d6e5ec)) - Alexandre ACEBEDO
+#### Miscellaneous Chores
+- (**deps**) Update atuin in src/010_tools.toml - ([e441835](https://github.com/aacebedo/devcontainer-base/commit/e4418358dcafdb56db872b08fa244b9a7a1520d8)) - ci-actions-dep-updater[bot]
+- (**deps**) Update MISE_VERSION in src/Dockerfile - ([244eef0](https://github.com/aacebedo/devcontainer-base/commit/244eef0ddcba115771a795332be0df64c03ef617)) - ci-actions-dep-updater[bot]
+- (**deps**) Update rtk in src/010_tools.toml - ([5ca8d98](https://github.com/aacebedo/devcontainer-base/commit/5ca8d988e21bee10494e9b71745bb4e002e25a06)) - ci-actions-dep-updater[bot]
+- (**deps**) Update jujutsu in src/010_tools.toml - ([c94e67f](https://github.com/aacebedo/devcontainer-base/commit/c94e67ffe825f40d48381763676d8da3a52e20c9)) - ci-actions-dep-updater[bot]
+- (**deps**) Update zoxide in src/010_tools.toml - ([1348f20](https://github.com/aacebedo/devcontainer-base/commit/1348f20ca74e6aad1f22c56307db6db176790083)) - ci-actions-dep-updater[bot]
+- (**deps**) apply boilerplate templates v0.11.2 - ([35ffb39](https://github.com/aacebedo/devcontainer-base/commit/35ffb39570746680df3783ac95e65439e8951b9e)) - Alexandre ACEBEDO
+
+- - -
+
 ## [v1.26.6](https://github.com/aacebedo/devcontainer-base/compare/862be80fbca3777b4bb0057aadd185e29c212ef1..v1.26.6) - 2026-11-30
 #### Miscellaneous Chores
 - (**deps**) Update BAT_VERSION in src/Dockerfile - ([0b5d25e](https://github.com/aacebedo/devcontainer-base/commit/0b5d25e01b0b99ed7f66f4ca267ba249c18ee624)) - ci-actions-dep-updater[bot]
