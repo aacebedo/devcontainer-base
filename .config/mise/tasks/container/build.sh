@@ -1,11 +1,10 @@
 #!/usr/bin/env bash
 
-# Local override of the boilerplate `container:build` task (.mise/tasks is included last, so it wins).
-# Same as the boilerplate script, plus an optional GitHub token passed as a build secret so that
+# Local override of the boilerplate `container:build` task (.config/mise/tasks is included last, so it wins).
+# Same as the boilerplate script (but not hidden), plus an optional GitHub token passed as a build secret so that
 # `mise install --system` in src/Dockerfile does not hit the anonymous GitHub API rate limit.
 
 #MISE description = "Build the container image"
-#MISE hide = true
 #MISE env.COMMIT_SHA = "{{vars.commit_sha}}"
 #MISE env.REPO_URL = "{{vars.repo_url}}"
 #MISE env.REPO_NAME = "{{vars.repo_name}}"
