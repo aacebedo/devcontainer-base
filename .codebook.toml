@@ -111,6 +111,20 @@ words = [
   "wget",
   "xzf",
   "zoxide",
+  "aloxaf",
+  "zle",
+  "autoload",
+  "bindkey",
+  "compdump",
+  "compinit",
+  "fpath",
+  "jbc",
+  "jbm",
+  "lazygit",
+  "lla",
+  "lzt",
+  "zshenv",
+  "zstyle",
 ]
 
 ignore_paths = [

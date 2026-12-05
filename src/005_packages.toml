@@ -1,0 +1,21 @@
+# System packages, applied at image build time with `mise bootstrap packages apply`.
+# Shipped in /etc/mise/conf.d so `mise bootstrap` in downstream images re-checks them
+# and downstream projects can add their own `[bootstrap.packages]`.
+
+[bootstrap.packages]
+"apt:bash" = "latest"
+"apt:ca-certificates" = "latest"
+"apt:curl" = "latest"
+"apt:fzf" = "latest"
+"apt:git" = "latest"
+"apt:gpg" = "latest"
+"apt:gpg-agent" = "latest"
+"apt:locales" = "latest"
+"apt:neovim" = "latest"
+"apt:openssh-client" = "latest"
+"apt:passwd" = "latest"
+"apt:sudo" = "latest"
+"apt:unzip" = "latest"
+"apt:wget" = "latest"
+"apt:xz-utils" = "latest"
+"apt:zsh" = "latest"

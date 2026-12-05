@@ -1,7 +1,19 @@
-# zsh-completions only extends $fpath, so it must be sourced before compinit.
-source /usr/local/share/zsh/plugins/zsh-completions/zsh-completions.plugin.zsh
+# Shell dotfiles, applied per user with `mise bootstrap --only dotfiles`
+# (at image build time for root and devcontaineruser, and again by `mise bootstrap` downstream).
+# The zshrc content is a managed block: lines outside the markers in ~/.zshrc are left alone.
 
-# Initialise the completion system; without this nothing (not even `cd <tab>`)
+[dotfiles]
+# The stock /etc/zsh/zshrc runs compinit before zsh-completions extends $fpath; our block runs it instead.
+"~/.zshenv/devcontainer-base" = { line = "skip_global_compinit=1" }
+
+"~/.zshrc/devcontainer-base" = { block = '''
+# zsh plugins are installed system-wide by mise (see /etc/mise/conf.d/010_tools.toml).
+ZSH_PLUGINS_DIR=/usr/local/share/mise/installs
+
+# zsh-completions only extends $fpath, so it must be sourced before compinit.
+source "$ZSH_PLUGINS_DIR/http-zsh-completions/latest/zsh-completions.plugin.zsh"
+
+# Initialize the completion system; without this nothing (not even `cd <tab>`)
 # completes, and fzf-tab has no completion widget to hook into.
 ZSH_COMPDUMP="${XDG_CACHE_HOME:-$HOME/.cache}/zsh/zcompdump-${ZSH_VERSION}"
 mkdir -p "${ZSH_COMPDUMP:h}"
@@ -15,8 +27,8 @@ eval "$(atuin init zsh)"
 eval "$(zoxide init zsh)"
 # fzf-tab must come after compinit and after anything else that binds ^I.
 zstyle ':completion:*' menu no
-source /usr/local/share/zsh/plugins/fzf-tab/fzf-tab.plugin.zsh
-source /usr/local/share/zsh/plugins/zsh-extract/extract.plugin.zsh
+source "$ZSH_PLUGINS_DIR/http-fzf-tab/latest/fzf-tab.plugin.zsh"
+source "$ZSH_PLUGINS_DIR/http-zsh-extract/latest/extract.plugin.zsh"
 
 alias -- eza='eza --icons auto --git'
 alias -- cat='bat'
@@ -45,3 +57,4 @@ alias -- m='mise'
 bindkey '^[[1;5D' backward-word    # Ctrl+Left
 bindkey '^[[1;5C' forward-word     # Ctrl+Right
 bindkey '^[[3~' delete-char				 # Del
+''' }

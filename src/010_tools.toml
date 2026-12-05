@@ -1,0 +1,28 @@
+# Tools installed system-wide at image build time with `mise install --system`.
+# Versions are bumped by updatecli (.updatecli/values.d/devcontainer-base.yaml).
+
+[settings]
+# Put the system shims where every user (and the sudo secure_path) already looks.
+system_shims_dir = "/usr/local/bin"
+
+[tools]
+helix = "25.07.1"
+starship = "1.27.0"
+zoxide = "0.10.0"
+atuin = "18.25.1"
+jj = "0.47.1"
+jjui = "0.10.14"
+ripgrep = "16.0.0"
+fd = "10.5.2"
+eza = "0.23.5"
+bat = "0.27.0"
+rtk = "0.49.0"
+"github:umlx5h/gtrash" = "0.0.6"
+
+# zsh plugins: source tarballs, sourced from zshrc via the `latest` symlink.
+# Inline tables must stay on one line (TOML + updatecli `inlineTable` pattern).
+# editorconfig-checker-disable
+"http:fzf-tab" = { version = "1.3.0", url = "https://github.com/Aloxaf/fzf-tab/archive/refs/tags/v{{ version }}.tar.gz" }
+"http:zsh-completions" = { version = "0.36.0", url = "https://github.com/zsh-users/zsh-completions/archive/refs/tags/{{ version }}.tar.gz" }
+"http:zsh-extract" = { version = "1", url = "https://github.com/le0me55i/zsh-extract/archive/refs/tags/{{ version }}.tar.gz" }
+# editorconfig-checker-enable
