@@ -125,6 +125,7 @@ words = [
   "lzt",
   "zshenv",
   "zstyle",
+  "earendil",
 ]
 
 ignore_paths = [

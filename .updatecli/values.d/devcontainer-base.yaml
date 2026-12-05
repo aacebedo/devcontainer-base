@@ -86,6 +86,20 @@ miseDeps:
     repo: rtk
     trimPrefix: true
     tomlKey: "rtk"
+  - slug: gh
+    file: src/010_tools.toml
+    kind: githubrelease
+    owner: cli
+    repo: cli
+    trimPrefix: true
+    tomlKey: "gh"
+  - slug: pi
+    file: src/010_tools.toml
+    kind: githubrelease
+    owner: earendil-works
+    repo: pi
+    trimPrefix: true
+    tomlKey: "pi"
   - slug: gtrash
     file: src/010_tools.toml
     kind: githubrelease

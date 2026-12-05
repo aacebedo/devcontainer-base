@@ -10,11 +10,11 @@ image="${IMAGE_NAME}:${COMMIT_SHA}"
 
 podman run --rm "${image}" /bin/zsh -lc "true"
 
-# System packages declared for mise bootstrap are all installed.
+# System packages declared for mise bootstrap are all installed (the Alpine ones are skipped).
 # shellcheck disable=SC2016
 podman run --rm "${image}" /bin/sh -c '
 status="$(mise bootstrap packages status)"
-if printf "%s\n" "$status" | grep -vE "[[:space:]]installed$"; then
+if printf "%s\n" "$status" | grep -vE "[[:space:]]installed$|^apk .*skipped"; then
 	echo "FAIL: some bootstrap packages are not installed" >&2
 	exit 1
 fi
@@ -35,7 +35,7 @@ podman run --rm --user root "${image}" /bin/sh -c "${check_dotfiles}"
 
 # Global mise tools: reachable without `mise activate`, as the user, as root and via sudo,
 # and exposed as mise shims in /usr/local/bin.
-tools="hx starship zoxide atuin jj jjui rg fd eza bat rtk gtrash"
+tools="hx starship zoxide atuin jj jjui rg fd eza bat rtk gtrash gh pi"
 # shellcheck disable=SC2016
 check_tools='
 set -eu
@@ -70,4 +70,15 @@ if [ -s /tmp/stderr ]; then
 	exit 1
 fi
 exit "$status"
+'
+
+# The zsh plugins still load from a directory with an untrusted mise.toml (mise itself then
+# complains on stderr, so only the plugin functions are checked).
+# shellcheck disable=SC2016
+podman run --rm -t "${image}" /bin/sh -c '
+mkdir -p /tmp/untrusted && cd /tmp/untrusted && printf "[env]\nFOO = \"bar\"\n" > mise.toml
+zsh -ic '\''
+whence -w extract fzf-tab-complete >/dev/null ||
+	{ echo "FAIL: zsh plugins not loaded in an untrusted directory"; exit 1; }
+'\'' 2>/dev/null
 '

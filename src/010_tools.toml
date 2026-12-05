@@ -17,9 +17,11 @@ fd = "10.5.2"
 eza = "0.23.5"
 bat = "0.27.0"
 rtk = "1.3.0"
+gh = "2.106.1"
+pi = "1.8.0"
 "github:umlx5h/gtrash" = "0.0.6"
 
-# zsh plugins: source tarballs, sourced from zshrc via the `latest` symlink.
+# zsh plugins: source tarballs, sourced from zshrc via `mise where`.
 # Inline tables must stay on one line (TOML + updatecli `inlineTable` pattern).
 # editorconfig-checker-disable
 "http:fzf-tab" = { version = "1.3.0", url = "https://github.com/Aloxaf/fzf-tab/archive/refs/tags/v{{ version }}.tar.gz" }

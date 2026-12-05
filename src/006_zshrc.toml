@@ -7,11 +7,12 @@
 "~/.zshenv/devcontainer-base" = { line = "skip_global_compinit=1" }
 
 "~/.zshrc/devcontainer-base" = { block = '''
-# zsh plugins are installed system-wide by mise (see /etc/mise/conf.d/010_tools.toml).
-ZSH_PLUGINS_DIR=/usr/local/share/mise/installs
+# zsh plugins are installed by mise (see /etc/mise/conf.d/010_tools.toml): system-wide
+# in this image, under the user's mise data dir elsewhere. Ask mise where they are, from /
+# so that an untrusted or pinning mise.toml in the current directory does not get in the way.
 
 # zsh-completions only extends $fpath, so it must be sourced before compinit.
-source "$ZSH_PLUGINS_DIR/http-zsh-completions/latest/zsh-completions.plugin.zsh"
+source "$(mise -C / where http:zsh-completions)/zsh-completions.plugin.zsh"
 
 # Initialize the completion system; without this nothing (not even `cd <tab>`)
 # completes, and fzf-tab has no completion widget to hook into.
@@ -27,8 +28,8 @@ eval "$(atuin init zsh)"
 eval "$(zoxide init zsh)"
 # fzf-tab must come after compinit and after anything else that binds ^I.
 zstyle ':completion:*' menu no
-source "$ZSH_PLUGINS_DIR/http-fzf-tab/latest/fzf-tab.plugin.zsh"
-source "$ZSH_PLUGINS_DIR/http-zsh-extract/latest/extract.plugin.zsh"
+source "$(mise -C / where http:fzf-tab)/fzf-tab.plugin.zsh"
+source "$(mise -C / where http:zsh-extract)/extract.plugin.zsh"
 
 alias -- eza='eza --icons auto --git'
 alias -- cat='bat'

@@ -1,6 +1,8 @@
 # System packages, applied at image build time with `mise bootstrap packages apply`.
 # Shipped in /etc/mise/conf.d so `mise bootstrap` in downstream images re-checks them
 # and downstream projects can add their own `[bootstrap.packages]`.
+# Each package is listed for apt (Debian, Ubuntu) and apk (Alpine): mise skips the managers
+# not available on the machine.
 
 [bootstrap.packages]
 "apt:bash" = "latest"
@@ -19,3 +21,20 @@
 "apt:wget" = "latest"
 "apt:xz-utils" = "latest"
 "apt:zsh" = "latest"
+
+"apk:bash" = "latest"
+"apk:ca-certificates" = "latest"
+"apk:curl" = "latest"
+"apk:fzf" = "latest"
+"apk:git" = "latest"
+"apk:gpg" = "latest"
+"apk:gpg-agent" = "latest"
+"apk:musl-locales" = "latest"
+"apk:neovim" = "latest"
+"apk:openssh-client-default" = "latest"
+"apk:shadow" = "latest"
+"apk:sudo" = "latest"
+"apk:unzip" = "latest"
+"apk:wget" = "latest"
+"apk:xz" = "latest"
+"apk:zsh" = "latest"
