@@ -7,80 +7,105 @@ dockerfileDeps:
     owner: jdx
     repo: mise
     trimPrefix: true
+
+miseDeps:
   - slug: helix
-    arg: HELIX_VERSION
-    file: src/Dockerfile
+    file: src/010_tools.toml
     kind: githubrelease
     owner: helix-editor
     repo: helix
     trimPrefix: false
+    tomlKey: "helix"
   - slug: starship
-    arg: STARSHIP_VERSION
-    file: src/Dockerfile
+    file: src/010_tools.toml
     kind: githubrelease
     owner: starship
     repo: starship
     trimPrefix: true
+    tomlKey: "starship"
   - slug: zoxide
-    arg: ZOXIDE_VERSION
-    file: src/Dockerfile
+    file: src/010_tools.toml
     kind: githubrelease
     owner: ajeetdsouza
     repo: zoxide
     trimPrefix: true
+    tomlKey: "zoxide"
   - slug: atuin
-    arg: ATUIN_VERSION
-    file: src/Dockerfile
+    file: src/010_tools.toml
     kind: githubrelease
     owner: atuinsh
     repo: atuin
     trimPrefix: true
+    tomlKey: "atuin"
   - slug: jujutsu
-    arg: JUJUTSU_VERSION
-    file: src/Dockerfile
+    file: src/010_tools.toml
     kind: githubrelease
     owner: jj-vcs
     repo: jj
     trimPrefix: true
+    tomlKey: "jj"
   - slug: jjui
-    arg: JJUI_VERSION
-    file: src/Dockerfile
+    file: src/010_tools.toml
     kind: githubrelease
     owner: idursun
     repo: jjui
     trimPrefix: true
+    tomlKey: "jjui"
   - slug: ripgrep
-    arg: RIPGREP_VERSION
-    file: src/Dockerfile
+    file: src/010_tools.toml
     kind: githubrelease
     owner: BurntSushi
     repo: ripgrep
     trimPrefix: false
+    tomlKey: "ripgrep"
   - slug: fd
-    arg: FD_VERSION
-    file: src/Dockerfile
+    file: src/010_tools.toml
     kind: githubrelease
     owner: sharkdp
     repo: fd
     trimPrefix: true
+    tomlKey: "fd"
   - slug: eza
-    arg: EZA_VERSION
-    file: src/Dockerfile
+    file: src/010_tools.toml
     kind: githubrelease
     owner: eza-community
     repo: eza
     trimPrefix: true
-  - slug: gtrash
-    arg: GTRASH_VERSION
-    file: src/Dockerfile
-    kind: githubrelease
-    owner: umlx5h
-    repo: gtrash
-    trimPrefix: true
+    tomlKey: "eza"
   - slug: bat
-    arg: BAT_VERSION
-    file: src/Dockerfile
+    file: src/010_tools.toml
     kind: githubrelease
     owner: sharkdp
     repo: bat
     trimPrefix: true
+    tomlKey: "bat"
+  - slug: rtk
+    file: src/010_tools.toml
+    kind: githubrelease
+    owner: rtk-ai
+    repo: rtk
+    trimPrefix: true
+    tomlKey: "rtk"
+  - slug: gtrash
+    file: src/010_tools.toml
+    kind: githubrelease
+    owner: umlx5h
+    repo: gtrash
+    trimPrefix: true
+    tomlKey: '"github:umlx5h/gtrash"'
+  - slug: fzf-tab
+    file: src/010_tools.toml
+    kind: githubrelease
+    owner: Aloxaf
+    repo: fzf-tab
+    trimPrefix: true
+    tomlKey: '"http:fzf-tab"'
+    inlineTable: true
+  - slug: zsh-completions
+    file: src/010_tools.toml
+    kind: githubrelease
+    owner: zsh-users
+    repo: zsh-completions
+    trimPrefix: false
+    tomlKey: '"http:zsh-completions"'
+    inlineTable: true

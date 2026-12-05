@@ -1,3 +1,8 @@
+# Starship prompt configuration, deployed per user to the default starship location
+# with `mise bootstrap --only dotfiles` (see 006_zshrc.toml).
+
+[dotfiles."~/.config/starship.toml"]
+content = '''
 add_newline = false
 command_timeout = 5000
 # editorconfig-checker-disable
@@ -63,3 +68,4 @@ time_format = "%R"
 [username]
 format = "( $user)"
 show_always = true
+'''
