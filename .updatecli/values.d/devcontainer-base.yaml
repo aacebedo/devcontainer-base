@@ -79,6 +79,13 @@ miseDeps:
     repo: bat
     trimPrefix: true
     tomlKey: "bat"
+  - slug: fzf
+    file: src/010_tools.toml
+    kind: githubrelease
+    owner: junegunn
+    repo: fzf
+    trimPrefix: true
+    tomlKey: "fzf"
   - slug: rtk
     file: src/010_tools.toml
     kind: githubrelease

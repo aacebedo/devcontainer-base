@@ -1,30 +1,35 @@
-FROM ubuntu:26.10
+FROM ubuntu:26.10 AS mise
 
 ARG MISE_VERSION=2026.12.3
 
+SHELL ["/bin/bash", "-eux", "-o", "pipefail", "-c"]
+
+# Download mise and strip its symbols (~40 MB), keeping binutils out of the final image.
+# hadolint ignore=DL3008
+RUN <<EOF
+apt-get update
+apt-get install -y --no-install-recommends binutils ca-certificates wget
+# editorconfig-checker-disable
+wget -nv -O /usr/local/bin/mise "https://github.com/jdx/mise/releases/download/v${MISE_VERSION}/mise-v${MISE_VERSION}-linux-x64-musl"
+# editorconfig-checker-enable
+strip /usr/local/bin/mise
+chmod +x /usr/local/bin/mise
+EOF
+
+FROM ubuntu:26.10
+
+COPY --from=mise /usr/local/bin/mise /usr/local/bin/mise
 COPY --chmod=0644 99_apt_no_recommends /etc/apt/apt.conf.d/99_apt_no_recommends
 COPY --chmod=644 001_common_config.toml 005_packages.toml 006_zshrc.toml 007_starship.toml /etc/mise/conf.d/
 COPY --chmod=755 entrypoint.sh /usr/local/bin/entrypoint.sh
 
 SHELL ["/bin/bash", "-eux", "-o", "pipefail", "-c"]
 
-# Only what is needed to download mise; every other package comes from mise bootstrap.
-# hadolint ignore=DL3008
-RUN <<EOF
-apt-get update
-apt-get install -y --no-install-recommends ca-certificates wget
-rm -rf /var/lib/apt/lists/*
-# editorconfig-checker-disable
-wget -nv -O /usr/local/bin/mise "https://github.com/jdx/mise/releases/download/v${MISE_VERSION}/mise-v${MISE_VERSION}-linux-x64"
-chmod +x /usr/local/bin/mise
-# editorconfig-checker-enable
-EOF
-
 RUN <<EOF
 mise bootstrap --only packages,dotfiles --yes
 locale-gen en_US.UTF-8
 update-locale LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8
-rm -rf /var/lib/apt/lists/* /root/.cache/mise /root/.local/share/mise /root/.local/state/mise
+rm -rf /usr/share/i18n /var/lib/apt/lists/* /root/.cache/mise /root/.local/share/mise /root/.local/state/mise
 EOF
 
 # hadolint ignore=DL3064

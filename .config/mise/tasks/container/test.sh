@@ -10,11 +10,11 @@ image="${IMAGE_NAME}:${COMMIT_SHA}"
 
 podman run --rm "${image}" /bin/zsh -lc "true"
 
-# System packages declared for mise bootstrap are all installed (the Alpine ones are skipped).
+# System packages declared for mise bootstrap are all installed (the Alpine and Nix ones are skipped).
 # shellcheck disable=SC2016
 podman run --rm "${image}" /bin/sh -c '
 status="$(mise bootstrap packages status)"
-if printf "%s\n" "$status" | grep -vE "[[:space:]]installed$|^apk .*skipped"; then
+if printf "%s\n" "$status" | grep -vE "[[:space:]]installed$|^(apk|nix) .*skipped"; then
 	echo "FAIL: some bootstrap packages are not installed" >&2
 	exit 1
 fi
@@ -35,7 +35,7 @@ podman run --rm --user root "${image}" /bin/sh -c "${check_dotfiles}"
 
 # Global mise tools: reachable without `mise activate`, as the user, as root and via sudo,
 # and exposed as mise shims in /usr/local/bin.
-tools="hx starship zoxide atuin jj jjui rg fd eza bat rtk gtrash gh pi"
+tools="hx starship zoxide atuin jj jjui rg fd eza bat fzf rtk gtrash gh pi"
 # shellcheck disable=SC2016
 check_tools='
 set -eu

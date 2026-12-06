@@ -1,19 +1,17 @@
 # System packages, applied at image build time with `mise bootstrap packages apply`.
 # Shipped in /etc/mise/conf.d so `mise bootstrap` in downstream images re-checks them
 # and downstream projects can add their own `[bootstrap.packages]`.
-# Each package is listed for apt (Debian, Ubuntu) and apk (Alpine): mise skips the managers
-# not available on the machine.
+# Each package is listed for apt (Debian, Ubuntu), apk (Alpine) and nix (NixOS, or any machine
+# with Nix): mise skips the managers not available on the machine.
 
 [bootstrap.packages]
 "apt:bash" = "latest"
 "apt:ca-certificates" = "latest"
 "apt:curl" = "latest"
-"apt:fzf" = "latest"
 "apt:git" = "latest"
 "apt:gpg" = "latest"
 "apt:gpg-agent" = "latest"
 "apt:locales" = "latest"
-"apt:neovim" = "latest"
 "apt:openssh-client" = "latest"
 "apt:passwd" = "latest"
 "apt:sudo" = "latest"
@@ -25,12 +23,10 @@
 "apk:bash" = "latest"
 "apk:ca-certificates" = "latest"
 "apk:curl" = "latest"
-"apk:fzf" = "latest"
 "apk:git" = "latest"
 "apk:gpg" = "latest"
 "apk:gpg-agent" = "latest"
 "apk:musl-locales" = "latest"
-"apk:neovim" = "latest"
 "apk:openssh-client-default" = "latest"
 "apk:shadow" = "latest"
 "apk:sudo" = "latest"
@@ -38,3 +34,15 @@
 "apk:wget" = "latest"
 "apk:xz" = "latest"
 "apk:zsh" = "latest"
+
+"nix:bashInteractive" = "latest"
+"nix:cacert" = "latest"
+"nix:curl" = "latest"
+"nix:git" = "latest"
+"nix:glibcLocales" = "latest"
+"nix:gnupg" = "latest"
+"nix:openssh" = "latest"
+"nix:unzip" = "latest"
+"nix:wget" = "latest"
+"nix:xz" = "latest"
+"nix:zsh" = "latest"
