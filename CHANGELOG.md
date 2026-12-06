@@ -2,6 +2,13 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v1.29.0](https://github.com/aacebedo/devcontainer-base/compare/7844a546ae9a0cba5c5fbe527e9ffbabf4f542ae..v1.29.0) - 2026-12-06
+#### Features
+- add bottom - ([4db656d](https://github.com/aacebedo/devcontainer-base/commit/4db656d720611f8b21ae79440d8f056d46cb8577)) - Alexandre ACEBEDO
+- optimize the image - ([7844a54](https://github.com/aacebedo/devcontainer-base/commit/7844a546ae9a0cba5c5fbe527e9ffbabf4f542ae)) - Alexandre ACEBEDO
+
+- - -
+
 ## [v1.28.0](https://github.com/aacebedo/devcontainer-base/compare/f22b96c68950078aa32272130c1cde30d1818cd1..v1.28.0) - 2026-12-05
 #### Features
 - add gh and pi - ([f22b96c](https://github.com/aacebedo/devcontainer-base/commit/f22b96c68950078aa32272130c1cde30d1818cd1)) - Alexandre ACEBEDO
