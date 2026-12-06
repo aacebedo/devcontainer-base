@@ -86,6 +86,13 @@ miseDeps:
     repo: fzf
     trimPrefix: true
     tomlKey: "fzf"
+  - slug: bottom
+    file: src/010_tools.toml
+    kind: githubrelease
+    owner: ClementTsang
+    repo: bottom
+    trimPrefix: false
+    tomlKey: "bottom"
   - slug: rtk
     file: src/010_tools.toml
     kind: githubrelease

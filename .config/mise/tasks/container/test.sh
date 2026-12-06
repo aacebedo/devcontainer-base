@@ -35,7 +35,7 @@ podman run --rm --user root "${image}" /bin/sh -c "${check_dotfiles}"
 
 # Global mise tools: reachable without `mise activate`, as the user, as root and via sudo,
 # and exposed as mise shims in /usr/local/bin.
-tools="hx starship zoxide atuin jj jjui rg fd eza bat fzf rtk gtrash gh pi"
+tools="hx starship zoxide atuin jj jjui rg fd eza bat fzf btm rtk gtrash gh pi"
 # shellcheck disable=SC2016
 check_tools='
 set -eu
