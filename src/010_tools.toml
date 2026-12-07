@@ -7,7 +7,7 @@ system_shims_dir = "/usr/local/bin"
 
 [tools]
 helix = "25.07.1"
-starship = "1.27.0"
+starship = "1.28.0"
 zoxide = "0.11.0"
 atuin = "18.26.0"
 jj = "0.48.0"
