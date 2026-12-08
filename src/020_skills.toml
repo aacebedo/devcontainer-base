@@ -1,0 +1,141 @@
+[settings]
+experimental = true
+
+[settings.skills]
+auto_sync = true
+prune = true
+
+[skills.ask-matt]
+source = "github:mattpocock/skills"
+path = "skills/engineering/ask-matt"
+version = "1.3.2"
+
+[skills.code-review]
+source = "github:mattpocock/skills"
+path = "skills/engineering/code-review"
+version = "1.3.2"
+
+[skills.codebase-design]
+source = "github:mattpocock/skills"
+path = "skills/engineering/codebase-design"
+version = "1.3.2"
+
+[skills.diagnosing-bugs]
+source = "github:mattpocock/skills"
+path = "skills/engineering/diagnosing-bugs"
+version = "1.3.2"
+
+[skills.domain-modeling]
+source = "github:mattpocock/skills"
+path = "skills/engineering/domain-modeling"
+version = "1.3.2"
+
+[skills.grill-with-docs]
+source = "github:mattpocock/skills"
+path = "skills/engineering/grill-with-docs"
+version = "1.3.2"
+
+[skills.implement]
+source = "github:mattpocock/skills"
+path = "skills/engineering/implement"
+version = "1.3.2"
+
+[skills.implement-spec]
+source = "github:mattpocock/skills"
+path = "skills/engineering/implement-spec"
+version = "1.3.2"
+
+[skills.improve-codebase-architecture]
+source = "github:mattpocock/skills"
+path = "skills/engineering/improve-codebase-architecture"
+version = "1.3.2"
+
+[skills.pr]
+source = "github:mattpocock/skills"
+path = "skills/engineering/pr"
+version = "1.3.2"
+
+[skills.prototype]
+source = "github:mattpocock/skills"
+path = "skills/engineering/prototype"
+version = "1.3.2"
+
+[skills.research]
+source = "github:mattpocock/skills"
+path = "skills/engineering/research"
+version = "1.3.2"
+
+[skills.retro]
+source = "github:mattpocock/skills"
+path = "skills/engineering/retro"
+version = "1.3.2"
+
+[skills.setup-matt-pocock-skills]
+source = "github:mattpocock/skills"
+path = "skills/engineering/setup-matt-pocock-skills"
+version = "1.3.2"
+
+[skills.tdd]
+source = "github:mattpocock/skills"
+path = "skills/engineering/tdd"
+version = "1.3.2"
+
+[skills.to-spec]
+source = "github:mattpocock/skills"
+path = "skills/engineering/to-spec"
+version = "1.3.2"
+
+[skills.to-tickets]
+source = "github:mattpocock/skills"
+path = "skills/engineering/to-tickets"
+version = "1.3.2"
+
+[skills.triage]
+source = "github:mattpocock/skills"
+path = "skills/engineering/triage"
+version = "1.3.2"
+
+[skills.wayfinder]
+source = "github:mattpocock/skills"
+path = "skills/engineering/wayfinder"
+version = "1.3.2"
+
+[skills.wizard]
+source = "github:mattpocock/skills"
+path = "skills/engineering/wizard"
+version = "1.3.2"
+
+[skills.grill-me]
+source = "github:mattpocock/skills"
+path = "skills/productivity/grill-me"
+version = "1.3.2"
+
+[skills.grilling]
+source = "github:mattpocock/skills"
+path = "skills/productivity/grilling"
+version = "1.3.2"
+
+[skills.handoff]
+source = "github:mattpocock/skills"
+path = "skills/productivity/handoff"
+version = "1.3.2"
+
+[skills.teach]
+source = "github:mattpocock/skills"
+path = "skills/productivity/teach"
+version = "1.3.2"
+
+[skills.to-questionnaire]
+source = "github:mattpocock/skills"
+path = "skills/productivity/to-questionnaire"
+version = "1.3.2"
+
+[skills.wait-what]
+source = "github:mattpocock/skills"
+path = "skills/productivity/wait-what"
+version = "1.3.2"
+
+[skills.writing-for-agents]
+source = "github:mattpocock/skills"
+path = "skills/productivity/writing-for-agents"
+version = "1.3.2"

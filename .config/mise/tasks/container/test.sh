@@ -35,7 +35,7 @@ podman run --rm --user root "${image}" /bin/sh -c "${check_dotfiles}"
 
 # Global mise tools: reachable without `mise activate`, as the user, as root and via sudo,
 # and exposed as mise shims in /usr/local/bin.
-tools="hx starship zoxide atuin jj jjui rg fd eza bat fzf btm rtk gtrash gh pi"
+tools="hx starship zoxide atuin jj jjui rg fd eza bat fzf btm rtk gtrash gh omp"
 # shellcheck disable=SC2016
 check_tools='
 set -eu
@@ -53,6 +53,20 @@ set -eu
 for tool in '"${tools}"'; do
 	target="$(readlink "/usr/local/bin/$tool" || true)"
 	[ "$target" = /usr/local/bin/mise ] || { echo "FAIL: /usr/local/bin/$tool is not a mise shim ($target)" >&2; exit 1; }
+done
+'
+
+# Agent skills declared in /etc/mise/conf.d/020_skills.toml are linked for the user,
+# in ~/.agents/skills and through the ~/.claude/skills link.
+# shellcheck disable=SC2016
+podman run --rm "${image}" /bin/sh -c '
+set -eu
+skills="$(sed -n "s/^\[skills\.\(.*\)\]$/\1/p" /etc/mise/conf.d/020_skills.toml)"
+[ -n "$skills" ] || { echo "FAIL: no skills declared" >&2; exit 1; }
+for skill in $skills; do
+	for dir in ~/.agents/skills ~/.claude/skills; do
+		[ -f "$dir/$skill/SKILL.md" ] || { echo "FAIL: skill $skill not linked in $dir" >&2; exit 1; }
+	done
 done
 '
 

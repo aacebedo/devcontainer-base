@@ -107,13 +107,13 @@ miseDeps:
     repo: cli
     trimPrefix: true
     tomlKey: "gh"
-  - slug: pi
+  - slug: oh-my-pi
     file: src/010_tools.toml
     kind: githubrelease
-    owner: earendil-works
-    repo: pi
+    owner: can1357
+    repo: oh-my-pi
     trimPrefix: true
-    tomlKey: "pi"
+    tomlKey: "oh-my-pi"
   - slug: gtrash
     file: src/010_tools.toml
     kind: githubrelease
@@ -137,3 +137,10 @@ miseDeps:
     trimPrefix: false
     tomlKey: '"http:zsh-completions"'
     inlineTable: true
+  - slug: mattpocock-skills
+    file: src/020_skills.toml
+    kind: githubrelease
+    owner: mattpocock
+    repo: skills
+    trimPrefix: true
+    tomlKey: "version"

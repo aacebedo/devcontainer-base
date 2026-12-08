@@ -70,6 +70,16 @@ WORKDIR /home/${DEVCONTAINER_USERNAME}
 # The user's dotfiles (~/.zshrc block, ~/.zshenv, ~/.config/starship.toml), declared in /etc/mise/conf.d.
 RUN mise bootstrap --only dotfiles --yes
 
+COPY --chmod=644 020_skills.toml /etc/mise/conf.d/020_skills.toml
+# hadolint ignore=SC2155
+RUN --mount=type=secret,id=MISE_GITHUB_TOKEN,mode=0444 <<EOF
+if [ -s /run/secrets/MISE_GITHUB_TOKEN ]; then
+  export MISE_GITHUB_TOKEN="$(cat /run/secrets/MISE_GITHUB_TOKEN)"
+fi
+mise install --yes
+rm -rf ~/.cache/mise
+EOF
+
 # editorconfig-checker-disable
 # hadolint ignore=SC2155
 ONBUILD RUN --mount=type=secret,id=MISE_GITHUB_TOKEN \
