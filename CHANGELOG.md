@@ -2,6 +2,13 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v1.29.1](https://github.com/aacebedo/devcontainer-base/compare/5b060a471c68f06ea2984f8b5953ede672161428..v1.29.1) - 2026-12-07
+#### Miscellaneous Chores
+- (**deps**) Update starship in src/010_tools.toml - ([5910f83](https://github.com/aacebedo/devcontainer-base/commit/5910f836acf29160c67909104ad23a06afd10c1c)) - ci-actions-dep-updater[bot]
+- (**deps**) Update MISE_VERSION in src/Dockerfile - ([5b060a4](https://github.com/aacebedo/devcontainer-base/commit/5b060a471c68f06ea2984f8b5953ede672161428)) - ci-actions-dep-updater[bot]
+
+- - -
+
 ## [v1.29.0](https://github.com/aacebedo/devcontainer-base/compare/7844a546ae9a0cba5c5fbe527e9ffbabf4f542ae..v1.29.0) - 2026-12-06
 #### Features
 - add bottom - ([4db656d](https://github.com/aacebedo/devcontainer-base/commit/4db656d720611f8b21ae79440d8f056d46cb8577)) - Alexandre ACEBEDO
