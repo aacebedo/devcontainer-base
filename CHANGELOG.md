@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v1.30.0](https://github.com/aacebedo/devcontainer-base/compare/39a894dc1addca445b1b5b49089a63218db03823..v1.30.0) - 2026-12-08
+#### Features
+- switch to oh-my-pi - ([39a894d](https://github.com/aacebedo/devcontainer-base/commit/39a894dc1addca445b1b5b49089a63218db03823)) - Alexandre ACEBEDO
+
+- - -
+
 ## [v1.29.1](https://github.com/aacebedo/devcontainer-base/compare/5b060a471c68f06ea2984f8b5953ede672161428..v1.29.1) - 2026-12-07
 #### Miscellaneous Chores
 - (**deps**) Update starship in src/010_tools.toml - ([5910f83](https://github.com/aacebedo/devcontainer-base/commit/5910f836acf29160c67909104ad23a06afd10c1c)) - ci-actions-dep-updater[bot]
