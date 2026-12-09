@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v1.30.1](https://github.com/aacebedo/devcontainer-base/compare/68038090b55a60266bbc76870c0bcf2747e3a62b..v1.30.1) - 2026-12-08
+#### Miscellaneous Chores
+- (**deps**) Update oh-my-pi in src/010_tools.toml - ([6803809](https://github.com/aacebedo/devcontainer-base/commit/68038090b55a60266bbc76870c0bcf2747e3a62b)) - ci-actions-dep-updater[bot]
+
+- - -
+
 ## [v1.30.0](https://github.com/aacebedo/devcontainer-base/compare/39a894dc1addca445b1b5b49089a63218db03823..v1.30.0) - 2026-12-08
 #### Features
 - switch to oh-my-pi - ([39a894d](https://github.com/aacebedo/devcontainer-base/commit/39a894dc1addca445b1b5b49089a63218db03823)) - Alexandre ACEBEDO
