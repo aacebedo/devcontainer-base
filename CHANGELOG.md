@@ -2,6 +2,15 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v1.30.2](https://github.com/aacebedo/devcontainer-base/compare/d003db052b7ce0d43ac82aac69ba590ed76d4012..v1.30.2) - 2026-12-15
+#### Miscellaneous Chores
+- (**deps**) Update gh in src/010_tools.toml - ([e9c9882](https://github.com/aacebedo/devcontainer-base/commit/e9c9882cea11d22f4ea182971e08a2b924a6d1d7)) - ci-actions-dep-updater[bot]
+- (**deps**) Update MISE_VERSION in src/Dockerfile - ([bef9f3f](https://github.com/aacebedo/devcontainer-base/commit/bef9f3f73d6368f7bb58a7795706e02dd2e177e5)) - ci-actions-dep-updater[bot]
+- (**deps**) Update oh-my-pi in src/010_tools.toml - ([536a2af](https://github.com/aacebedo/devcontainer-base/commit/536a2af828d1a124cb5055646954efafd710c34f)) - ci-actions-dep-updater[bot]
+- (**deps**) Update atuin in src/010_tools.toml - ([d003db0](https://github.com/aacebedo/devcontainer-base/commit/d003db052b7ce0d43ac82aac69ba590ed76d4012)) - ci-actions-dep-updater[bot]
+
+- - -
+
 ## [v1.30.1](https://github.com/aacebedo/devcontainer-base/compare/68038090b55a60266bbc76870c0bcf2747e3a62b..v1.30.1) - 2026-12-08
 #### Miscellaneous Chores
 - (**deps**) Update oh-my-pi in src/010_tools.toml - ([6803809](https://github.com/aacebedo/devcontainer-base/commit/68038090b55a60266bbc76870c0bcf2747e3a62b)) - ci-actions-dep-updater[bot]
