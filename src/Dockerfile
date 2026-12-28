@@ -1,6 +1,6 @@
 FROM ubuntu:26.10 AS mise
 
-ARG MISE_VERSION=2026.12.14
+ARG MISE_VERSION=2026.12.21
 
 SHELL ["/bin/bash", "-eux", "-o", "pipefail", "-c"]
 
